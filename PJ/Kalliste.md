@@ -17,6 +17,8 @@ Description :
 PNJ lié :
 Lieu lié :
 - [[La Crique Aux Mouettes]]
+- [[Saltmarsh]]
+- [[La maison hantée]]
 
 Background résumé : 
 Tu t'es retrouvée à la Crique aux Mouettes à la suite d'une avarie sur le bateau qui te menée à Saltmarsh.

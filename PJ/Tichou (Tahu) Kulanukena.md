@@ -22,6 +22,8 @@ PNJ lié :
 Lieu lié : 
 - [[La boulangerie]]
 - [[La Crique Aux Mouettes]]
+- [[Saltmarsh]]
+- [[La maison hantée]]
 
 Background résumé : 
 Tu aimes prendre soin de tes proches, que ça soit en leur préparant de bon petits plats ou en les soutenant dans leurs objectifs. Tu accompagnes tes amis car tu sais qu'ils mouraient de faim sans toi et que tu aimerais enrichir tes connaissances culinaires.

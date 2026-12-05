@@ -22,6 +22,8 @@ PNJ lié :
 
 Lieu lié :
 - [[La Crique Aux Mouettes]]
+- [[Saltmarsh]]
+- [[La maison hantée]]
 
 Background résumé : 
 Suivant les préceptes de Celestian tu es sur le point de vouer ta vie au voyage, nourrissant le secret espoir de retrouver ta mère disparue lors d'une tempête.

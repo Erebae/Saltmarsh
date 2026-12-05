@@ -22,6 +22,8 @@ PNJ lié :
 Lieu lié :
 - [[L'auberge du Narval Rieur]]
 - [[La Crique Aux Mouettes]]
+- [[Saltmarsh]]
+- [[La maison hantée]]
 
 Background résumé : 
 Amoureux de Nyra Velora, tu ne pourras obtenir sa main qu'à la condition d'avoir fait montre de ta valeur auprès de ses parents. Tu espères donc trouver fortune et renommée par delà les mers.
