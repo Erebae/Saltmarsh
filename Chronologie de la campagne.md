@@ -22,7 +22,8 @@ Jour 6 :
 - Depart pour [[La maison hantée]]
 - Visite de [[La maison hantée]]
 	- RDC :
-		- [[Kalliste]] a failli mourir à cause des nuées d'araignées
+		- 
 	- 1er étage :
-		- [[Tichou (Tahu) Kulanukena]] a failli mourir à cause des spores de moisissure jaune
+		- [[Kalliste]] a failli mourir à cause des nuées d'araignées (salle 13)
+		- [[Tichou (Tahu) Kulanukena]] a failli mourir à cause des spores de moisissure jaune (salle 11)
 - 
